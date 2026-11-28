@@ -1,0 +1,22 @@
+#!/bin/bash
+
+CACHE="$HOME/.cache/ml4w/hyprland-dotfiles/lockscreen.jpg"
+
+FILE=$(zenity --file-selection \
+    --title="Choose Lockscreen Wallpaper" \
+    --file-filter="Images | *.jpg *.jpeg *.png *.webp")
+
+if [ -z "$FILE" ]; then
+    exit 0
+fi
+
+mkdir -p "$(dirname "$CACHE")"
+
+magick "$FILE" "$CACHE"
+
+hyprctl reload
+
+zenity --info \
+    --title="Lockscreen Wallpaper" \
+    --text="Lockscreen wallpaper changed!"
+

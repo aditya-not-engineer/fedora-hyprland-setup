@@ -1,0 +1,30 @@
+[Desktop Entry]
+FullScreen=false
+shouldShowMenuBarComingFromFullScreen=true
+shouldShowToolBarComingFromFullScreen=true
+
+[General]
+LockSidebar=true
+ShowSidebar=true
+
+[Recent Files]
+File1[$e]=$HOME/Downloads/1.jpg
+File10[$e]=$HOME/Downloads/WhatsApp Image 2026-10-28 at 18.25.08.jpeg
+File2[$e]=$HOME/Pictures/wallpapers/Rhaenyra & Daemon.jpg
+File3[$e]=$HOME/Pictures/fastfetch-charizard.png
+File4[$e]=$HOME/Downloads/cat.jpg
+File5[$e]=$HOME/Downloads/WhatsApp Image 2026-09-29 at 19.27.51.jpeg
+File6[$e]=$HOME/Downloads/WhatsApp Image 2026-09-29 at 19.18.51(1).jpeg
+File7[$e]=$HOME/Downloads/WhatsApp Image 2026-09-29 at 19.18.51.jpeg
+File8[$e]=$HOME/Downloads/WhatsApp Image 2026-09-29 at 19.26.34.jpeg
+File9[$e]=$HOME/Pictures/screenshot_20260928_012052.jpg
+Name1[$e]=1.jpg
+Name10[$e]=WhatsApp Image 2026-10-28 at 18.25.08.jpeg
+Name2[$e]=Rhaenyra & Daemon.jpg
+Name3[$e]=fastfetch-charizard.png
+Name4[$e]=cat.jpg
+Name5[$e]=WhatsApp Image 2026-09-29 at 19.27.51.jpeg
+Name6[$e]=WhatsApp Image 2026-09-29 at 19.18.51(1).jpeg
+Name7[$e]=WhatsApp Image 2026-09-29 at 19.18.51.jpeg
+Name8[$e]=WhatsApp Image 2026-09-29 at 19.26.34.jpeg
+Name9[$e]=screenshot_20260928_012052.jpg

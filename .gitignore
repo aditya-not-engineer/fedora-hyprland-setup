@@ -1,0 +1,3 @@
+# local leftovers
+*.pre-restore-*
+fedora-config-backup-*/

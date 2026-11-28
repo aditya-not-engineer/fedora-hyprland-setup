@@ -1,0 +1,8 @@
+com.heroicgameslauncher.hgl
+com.spotify.Client
+com.visualstudio.code
+dk.nikse.subtitleedit
+io.github.ilya_zlobintsev.LACT
+io.mpv.Mpv
+org.telegram.desktop
+org.vinegarhq.Sober

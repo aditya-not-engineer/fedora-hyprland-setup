@@ -1,0 +1,6 @@
+/home/ADITYA_GOD/.local/share/icons:
+Bibata-Modern-Amber
+Bibata-Modern-Classic
+hicolor
+kora
+kora-pgrey

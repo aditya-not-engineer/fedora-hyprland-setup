@@ -1,0 +1,2 @@
+agy  (ELF 64-bit LSB pie executable)
+oh-my-posh  (ELF 64-bit LSB executable)

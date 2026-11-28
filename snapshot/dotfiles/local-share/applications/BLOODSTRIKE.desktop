@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=BLOODSTRIKE
+Comment=Play this game on Steam
+Exec=steam steam://rungameid/3199170
+Icon=steam_icon_3199170
+Terminal=false
+Type=Application
+Categories=Game;

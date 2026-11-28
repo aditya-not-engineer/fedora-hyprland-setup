@@ -1,0 +1,7 @@
+che/nerd-fonts
+erikreider/SwayNotificationCenter
+lionheartp/Hyprland
+lukenukem/asus-linux
+peterwu/rendezvous
+phracek/PyCharm
+tofik/nwg-shell
